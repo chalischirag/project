@@ -1,0 +1,56 @@
+[
+  {
+    "$set": {
+      "runtime": {
+        "$convert": {
+          "input": "$runtimeMinutes",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$titleType",
+      "missing": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$runtime",
+                null
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "extended": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                "$runtime",
+                300
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "min": {
+        "$min": "$runtime"
+      },
+      "max": {
+        "$max": "$runtime"
+      },
+      "mean": {
+        "$avg": "$runtime"
+      }
+    }
+  }
+]
