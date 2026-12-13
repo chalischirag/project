@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "endYear",
+    "present": 100000,
+    "missing": 87537
+  },
+  {
+    "_id": "runtimeMinutes",
+    "present": 100000,
+    "missing": 18133
+  },
+  {
+    "_id": "genres",
+    "present": 100000,
+    "missing": 3410
+  },
+  {
+    "_id": "startYear",
+    "present": 100000,
+    "missing": 14
+  },
+  {
+    "_id": "primaryTitle",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "_id",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "averageRating",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "isAdult",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "tconst",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "titleType",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "originalTitle",
+    "present": 100000,
+    "missing": 0
+  },
+  {
+    "_id": "numVotes",
+    "present": 100000,
+    "missing": 0
+  }
+]
