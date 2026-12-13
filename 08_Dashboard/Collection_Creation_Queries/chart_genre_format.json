@@ -1,0 +1,52 @@
+[
+  {
+    "$match": {
+      "genres": {
+        "$type": "array"
+      }
+    }
+  },
+  {
+    "$unwind": "$genres"
+  },
+  {
+    "$group": {
+      "_id": {
+        "genre": "$genres",
+        "titleType": "$titleType"
+      },
+      "totalTitles": {
+        "$sum": 1
+      },
+      "avgRating": {
+        "$avg": "$averageRating"
+      },
+      "avgVotes": {
+        "$avg": "$numVotes"
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id.genre",
+      "titleType": "$_id.titleType",
+      "totalTitles": 1,
+      "avgRating": {
+        "$round": [
+          "$avgRating",
+          2
+        ]
+      },
+      "avgVotes": {
+        "$round": [
+          "$avgVotes",
+          0
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_genre_format"
+  }
+]
