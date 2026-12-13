@@ -1,0 +1,99 @@
+[
+  {
+    "$match": {
+      "genres": {
+        "$type": "array"
+      }
+    }
+  },
+  {
+    "$unwind": "$genres"
+  },
+  {
+    "$group": {
+      "_id": "$genres",
+      "totalTitles": {
+        "$sum": 1
+      },
+      "avgRating": {
+        "$avg": "$averageRating"
+      },
+      "avgVotes": {
+        "$avg": "$numVotes"
+      },
+      "totalVotes": {
+        "$sum": "$numVotes"
+      },
+      "ratingVoteSum": {
+        "$sum": {
+          "$multiply": [
+            "$averageRating",
+            "$numVotes"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id",
+      "totalTitles": 1,
+      "totalVotes": 1,
+      "avgRating": {
+        "$round": [
+          "$avgRating",
+          2
+        ]
+      },
+      "avgVotes": {
+        "$round": [
+          "$avgVotes",
+          0
+        ]
+      },
+      "weightedRating": {
+        "$round": [
+          {
+            "$divide": [
+              "$ratingVoteSum",
+              "$totalVotes"
+            ]
+          },
+          2
+        ]
+      },
+      "strategicOpportunity": {
+        "$and": [
+          {
+            "$gte": [
+              "$totalTitles",
+              500
+            ]
+          },
+          {
+            "$lte": [
+              "$totalTitles",
+              10000
+            ]
+          },
+          {
+            "$gte": [
+              "$avgRating",
+              6.5
+            ]
+          },
+          {
+            "$gte": [
+              "$avgVotes",
+              3000
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_genre_performance"
+  }
+]
