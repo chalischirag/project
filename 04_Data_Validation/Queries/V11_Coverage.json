@@ -1,0 +1,66 @@
+[
+  {
+    "$group": {
+      "_id": "$titleType",
+      "total": {
+        "$sum": 1
+      },
+      "complete": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$startYear",
+                    null
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$runtimeMinutes",
+                    null
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$genres",
+                    null
+                  ]
+                },
+                {
+                  "$isNumber": "$averageRating"
+                },
+                {
+                  "$isNumber": "$numVotes"
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "coveragePercentage": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$complete",
+                  "$total"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  }
+]
