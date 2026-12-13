@@ -1,0 +1,12 @@
+[
+  {
+    "$project": {
+      "_id": 0
+    }
+  },
+  {
+    "$sort": {
+      "medianVotes": -1
+    }
+  }
+]
