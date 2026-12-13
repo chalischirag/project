@@ -1,3 +1,6 @@
 # Post-cleaning results
 
 100,000 retained; duplicate identifiers none. Ratings double 100,000; runtime int 81,867/null 18,133; genres array 96,590/null 3,410; start year int 99,986/null 14. Source reconciliation matched 100,000 with zero differences across 11 checked fields. Invalid ratings, votes, adult flags, runtimes and years zero under tested rules. Extended runtimes 163; future end year 2027: 17. Recorded findings, not raw exports.
+
+## Verified validation evidence
+Both source collections contain 100,000 records and 100,000 unique tconst values. All 100,000 combined records match exactly one document in each source. Before and after cleaning, the tested domain rules found zero invalid IDs, ratings, votes, adult flags, runtimes, years below 1870 or end years before start years. All 100,000 cleaned records match one combined document by _id. Coverage remains 67,366 movies (89.51%) and 12,729 series (51.44%). Extended runtimes (163) and missing runtimes (18,133) are retained. The query and output files in 04_Data_Validation and 06_Post_Cleaning_Validation provide live execution evidence. Upper year plausibility and external verification of extreme runtimes are not established by these checks.
