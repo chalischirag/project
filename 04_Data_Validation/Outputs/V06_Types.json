@@ -1,0 +1,121 @@
+[
+  {
+    "_id": {
+      "field": "genres",
+      "type": "null"
+    },
+    "count": 3410
+  },
+  {
+    "_id": {
+      "field": "tconst",
+      "type": "string"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "startYear",
+      "type": "null"
+    },
+    "count": 14
+  },
+  {
+    "_id": {
+      "field": "averageRating",
+      "type": "int"
+    },
+    "count": 10285
+  },
+  {
+    "_id": {
+      "field": "originalTitle",
+      "type": "string"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "genres",
+      "type": "string"
+    },
+    "count": 96590
+  },
+  {
+    "_id": {
+      "field": "averageRating",
+      "type": "double"
+    },
+    "count": 89715
+  },
+  {
+    "_id": {
+      "field": "startYear",
+      "type": "string"
+    },
+    "count": 99986
+  },
+  {
+    "_id": {
+      "field": "endYear",
+      "type": "string"
+    },
+    "count": 12463
+  },
+  {
+    "_id": {
+      "field": "titleType",
+      "type": "string"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "endYear",
+      "type": "null"
+    },
+    "count": 87537
+  },
+  {
+    "_id": {
+      "field": "_id",
+      "type": "objectId"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "numVotes",
+      "type": "int"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "runtimeMinutes",
+      "type": "string"
+    },
+    "count": 81867
+  },
+  {
+    "_id": {
+      "field": "primaryTitle",
+      "type": "string"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "isAdult",
+      "type": "string"
+    },
+    "count": 100000
+  },
+  {
+    "_id": {
+      "field": "runtimeMinutes",
+      "type": "null"
+    },
+    "count": 18133
+  }
+]
