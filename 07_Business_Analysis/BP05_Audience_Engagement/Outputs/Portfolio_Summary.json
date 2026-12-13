@@ -1,0 +1,122 @@
+[
+  {
+    "totalTitles": 12889,
+    "totalVotes": 312585,
+    "hiddenGems": 0,
+    "highRated": 0,
+    "audienceSegment": "Low priority",
+    "titleType": "movie",
+    "avgRating": 4.81,
+    "avgVotes": 24,
+    "weightedRating": 4.84,
+    "highRatedPercentage": 0
+  },
+  {
+    "totalTitles": 3806,
+    "totalVotes": 75520,
+    "hiddenGems": 0,
+    "highRated": 0,
+    "audienceSegment": "Low priority",
+    "titleType": "tvSeries",
+    "avgRating": 4.67,
+    "avgVotes": 20,
+    "weightedRating": 4.7,
+    "highRatedPercentage": 0
+  },
+  {
+    "totalTitles": 57548,
+    "totalVotes": 192732562,
+    "hiddenGems": 0,
+    "highRated": 4278,
+    "audienceSegment": "Other content",
+    "titleType": "movie",
+    "avgRating": 6.41,
+    "avgVotes": 3349,
+    "weightedRating": 6.93,
+    "highRatedPercentage": 7.43
+  },
+  {
+    "totalTitles": 19106,
+    "totalVotes": 16570825,
+    "hiddenGems": 0,
+    "highRated": 3326,
+    "audienceSegment": "Other content",
+    "titleType": "tvSeries",
+    "avgRating": 7.07,
+    "avgVotes": 867,
+    "weightedRating": 7.24,
+    "highRatedPercentage": 17.41
+  },
+  {
+    "totalTitles": 1858,
+    "totalVotes": 59513,
+    "hiddenGems": 1858,
+    "highRated": 1858,
+    "audienceSegment": "Potential hidden gems",
+    "titleType": "movie",
+    "avgRating": 8.47,
+    "avgVotes": 32,
+    "weightedRating": 8.47,
+    "highRatedPercentage": 100
+  },
+  {
+    "totalTitles": 1246,
+    "totalVotes": 41409,
+    "hiddenGems": 1246,
+    "highRated": 1246,
+    "audienceSegment": "Potential hidden gems",
+    "titleType": "tvSeries",
+    "avgRating": 8.44,
+    "avgVotes": 33,
+    "weightedRating": 8.44,
+    "highRatedPercentage": 100
+  },
+  {
+    "totalTitles": 2641,
+    "totalVotes": 33105132,
+    "hiddenGems": 0,
+    "highRated": 0,
+    "audienceSegment": "Quality concern",
+    "titleType": "movie",
+    "avgRating": 4.98,
+    "avgVotes": 12535,
+    "weightedRating": 5.22,
+    "highRatedPercentage": 0
+  },
+  {
+    "totalTitles": 163,
+    "totalVotes": 996632,
+    "hiddenGems": 0,
+    "highRated": 0,
+    "audienceSegment": "Quality concern",
+    "titleType": "tvSeries",
+    "avgRating": 4.88,
+    "avgVotes": 6114,
+    "weightedRating": 4.81,
+    "highRatedPercentage": 0
+  },
+  {
+    "totalTitles": 321,
+    "totalVotes": 46948016,
+    "hiddenGems": 0,
+    "highRated": 321,
+    "audienceSegment": "Star content",
+    "titleType": "movie",
+    "avgRating": 8.24,
+    "avgVotes": 146256,
+    "weightedRating": 8.39,
+    "highRatedPercentage": 100
+  },
+  {
+    "totalTitles": 422,
+    "totalVotes": 21273524,
+    "hiddenGems": 0,
+    "highRated": 422,
+    "audienceSegment": "Star content",
+    "titleType": "tvSeries",
+    "avgRating": 8.35,
+    "avgVotes": 50411,
+    "weightedRating": 8.51,
+    "highRatedPercentage": 100
+  }
+]
