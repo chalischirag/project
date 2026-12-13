@@ -1,0 +1,33 @@
+[
+  {
+    "$lookup": {
+      "from": "title_basics",
+      "localField": "tconst",
+      "foreignField": "tconst",
+      "as": "b"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "title_ratings",
+      "localField": "tconst",
+      "foreignField": "tconst",
+      "as": "r"
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "basicsMatches": {
+          "$size": "$b"
+        },
+        "ratingsMatches": {
+          "$size": "$r"
+        }
+      },
+      "totalRecords": {
+        "$sum": 1
+      }
+    }
+  }
+]
