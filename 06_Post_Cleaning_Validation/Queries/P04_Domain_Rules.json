@@ -1,0 +1,285 @@
+[
+  {
+    "$set": {
+      "start": {
+        "$convert": {
+          "input": "$startYear",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "end": {
+        "$convert": {
+          "input": "$endYear",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "runtime": {
+        "$convert": {
+          "input": "$runtimeMinutes",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      },
+      "adult": {
+        "$convert": {
+          "input": "$isAdult",
+          "to": "int",
+          "onError": null,
+          "onNull": null
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "invalidID": {
+        "$sum": {
+          "$cond": [
+            {
+              "$not": [
+                {
+                  "$regexMatch": {
+                    "input": {
+                      "$convert": {
+                        "input": "$tconst",
+                        "to": "string",
+                        "onError": "",
+                        "onNull": ""
+                      }
+                    },
+                    "regex": "^tt[0-9]+$"
+                  }
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidRating": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$not": [
+                    {
+                      "$isNumber": "$averageRating"
+                    }
+                  ]
+                },
+                {
+                  "$lt": [
+                    "$averageRating",
+                    1
+                  ]
+                },
+                {
+                  "$gt": [
+                    "$averageRating",
+                    10
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidVotes": {
+        "$sum": {
+          "$cond": [
+            {
+              "$or": [
+                {
+                  "$not": [
+                    {
+                      "$in": [
+                        {
+                          "$type": "$numVotes"
+                        },
+                        [
+                          "int",
+                          "long"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$numVotes",
+                    0
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidAdult": {
+        "$sum": {
+          "$cond": [
+            {
+              "$not": [
+                {
+                  "$in": [
+                    "$adult",
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidRuntime": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$runtimeMinutes",
+                    null
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "$eq": [
+                        "$runtime",
+                        null
+                      ]
+                    },
+                    {
+                      "$lte": [
+                        "$runtime",
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidStart": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$startYear",
+                    null
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "$eq": [
+                        "$start",
+                        null
+                      ]
+                    },
+                    {
+                      "$lt": [
+                        "$start",
+                        1870
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "invalidEnd": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$endYear",
+                    null
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "$eq": [
+                        "$end",
+                        null
+                      ]
+                    },
+                    {
+                      "$lt": [
+                        "$end",
+                        1870
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "endBeforeStart": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$start",
+                    null
+                  ]
+                },
+                {
+                  "$ne": [
+                    "$end",
+                    null
+                  ]
+                },
+                {
+                  "$lt": [
+                    "$end",
+                    "$start"
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+]
