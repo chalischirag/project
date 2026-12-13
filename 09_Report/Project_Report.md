@@ -33,7 +33,7 @@ erDiagram
  }
 ```
 
-MongoDB uses `_id` as its document identifier. `tconst` is the logical unique business key, not a declared relational primary key. The intended sampled relationship is one-to-one because sampling uses matched title IDs; final bidirectional reconciliation evidence is pending.
+MongoDB uses `_id` as its document identifier. `tconst` is the logical unique business key, not a declared relational primary key. The intended sampled relationship is one-to-one because sampling uses matched title IDs; source uniqueness and exact one-to-one matches have been verified.
 
 ```mermaid
 flowchart TD
@@ -50,7 +50,7 @@ The source collections remain separate; `$lookup` matches on tconst, `$unwind` f
 Join on tconst using lookup and unwind; materialise imdb_combined. Convert years, runtime and adult flag to integers, ratings to doubles and genre strings to arrays. Derive runtimeCategory. Preserve nulls and all 100,000 records. See [cleaning log](../05_Data_Cleaning/Cleaning_Log.md).
 
 ## Validation and fitness
-No duplicate tconst in combined or cleaned data. Missing runtime: 18,133; genres: 3,410; start year: 14; end year: 87,537 (often not applicable to movies). Complete analytical coverage: 80,095 titles. Extended runtimes above 300 minutes: 163, retained and flagged rather than deleted. Post-cleaning checks found no invalid ratings, votes, adult flags, runtimes or year ordering under the tested rules. Final reverse relationship reconciliation and full query evidence remain pending. See [validation](../04_Data_Validation/Validation_Log.md) and [post-cleaning evidence](../06_Post_Cleaning_Validation/README.md).
+No duplicate tconst in combined or cleaned data. Missing runtime: 18,133; genres: 3,410; start year: 14; end year: 87,537 (often not applicable to movies). Complete analytical coverage: 80,095 titles. Extended runtimes above 300 minutes: 163, retained and flagged rather than deleted. Post-cleaning checks found no invalid ratings, votes, adult flags, runtimes or year ordering under the tested rules. Both source collections have 100,000 unique IDs and all 100,000 combined titles match exactly one document in each source. See [validation](../04_Data_Validation/Validation_Log.md) and [post-cleaning evidence](../06_Post_Cleaning_Validation/README.md).
 
 ## Genre portfolio optimisation
 
@@ -165,3 +165,7 @@ A balanced portfolio combining movie engagement, series satisfaction, selective 
 
 ## Reproduction
 Use the supplied sampled files or official source downloads, import title_basics and title_ratings into IMDb_BDMA, execute the join and cleaning pipelines in Compass Text View, run validation and business analysis queries, and create the ten chart collections. `$out` replaces destination collections. Combined and cleaned ZIP uploads are reported by the team but filenames and contents remain unverified. Exact resampling requires the original snapshot.
+
+
+## Verified validation evidence
+Both source collections contain 100,000 records and 100,000 unique tconst values. All 100,000 combined records match exactly one document in each source. Before and after cleaning, the tested domain rules found zero invalid IDs, ratings, votes, adult flags, runtimes, years below 1870 or end years before start years. All 100,000 cleaned records match one combined document by _id. Coverage remains 67,366 movies (89.51%) and 12,729 series (51.44%). Extended runtimes (163) and missing runtimes (18,133) are retained. The query and output files in 04_Data_Validation and 06_Post_Cleaning_Validation provide live execution evidence. Upper year plausibility and external verification of extreme runtimes are not established by these checks.
