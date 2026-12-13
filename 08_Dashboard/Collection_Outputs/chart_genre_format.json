@@ -1,0 +1,373 @@
+[
+  {
+    "totalTitles": 2855,
+    "genre": "Family",
+    "titleType": "movie",
+    "avgRating": 6.17,
+    "avgVotes": 3733
+  },
+  {
+    "totalTitles": 1126,
+    "genre": "Western",
+    "titleType": "movie",
+    "avgRating": 5.79,
+    "avgVotes": 1838
+  },
+  {
+    "totalTitles": 2292,
+    "genre": "Fantasy",
+    "titleType": "movie",
+    "avgRating": 5.82,
+    "avgVotes": 11401
+  },
+  {
+    "totalTitles": 961,
+    "genre": "Adult",
+    "titleType": "movie",
+    "avgRating": 5.71,
+    "avgVotes": 66
+  },
+  {
+    "totalTitles": 628,
+    "genre": "Thriller",
+    "titleType": "tvSeries",
+    "avgRating": 6.79,
+    "avgVotes": 5855
+  },
+  {
+    "totalTitles": 460,
+    "genre": "News",
+    "titleType": "tvSeries",
+    "avgRating": 6.04,
+    "avgVotes": 134
+  },
+  {
+    "totalTitles": 1239,
+    "genre": "Talk-Show",
+    "titleType": "tvSeries",
+    "avgRating": 6.25,
+    "avgVotes": 189
+  },
+  {
+    "totalTitles": 59,
+    "genre": "Western",
+    "titleType": "tvSeries",
+    "avgRating": 7.22,
+    "avgVotes": 2571
+  },
+  {
+    "totalTitles": 664,
+    "genre": "Music",
+    "titleType": "tvSeries",
+    "avgRating": 6.51,
+    "avgVotes": 320
+  },
+  {
+    "totalTitles": 8193,
+    "genre": "Romance",
+    "titleType": "movie",
+    "avgRating": 6.07,
+    "avgVotes": 3748
+  },
+  {
+    "totalTitles": 288,
+    "genre": "Biography",
+    "titleType": "tvSeries",
+    "avgRating": 7.01,
+    "avgVotes": 1163
+  },
+  {
+    "totalTitles": 174,
+    "genre": "Film-Noir",
+    "titleType": "movie",
+    "avgRating": 6.47,
+    "avgVotes": 6990
+  },
+  {
+    "totalTitles": 2177,
+    "genre": "History",
+    "titleType": "movie",
+    "avgRating": 6.79,
+    "avgVotes": 3643
+  },
+  {
+    "totalTitles": 145,
+    "genre": "Musical",
+    "titleType": "tvSeries",
+    "avgRating": 6.63,
+    "avgVotes": 458
+  },
+  {
+    "totalTitles": 801,
+    "genre": "Fantasy",
+    "titleType": "tvSeries",
+    "avgRating": 6.82,
+    "avgVotes": 8017
+  },
+  {
+    "totalTitles": 6717,
+    "genre": "Drama",
+    "titleType": "tvSeries",
+    "avgRating": 6.86,
+    "avgVotes": 3712
+  },
+  {
+    "totalTitles": 1640,
+    "genre": "Action",
+    "titleType": "tvSeries",
+    "avgRating": 6.91,
+    "avgVotes": 5694
+  },
+  {
+    "totalTitles": 238,
+    "genre": "Adult",
+    "titleType": "tvSeries",
+    "avgRating": 6.26,
+    "avgVotes": 23
+  },
+  {
+    "totalTitles": 2392,
+    "genre": "Biography",
+    "titleType": "movie",
+    "avgRating": 6.91,
+    "avgVotes": 7250
+  },
+  {
+    "totalTitles": 1532,
+    "genre": "War",
+    "titleType": "movie",
+    "avgRating": 6.38,
+    "avgVotes": 4304
+  },
+  {
+    "totalTitles": 967,
+    "genre": "Game-Show",
+    "titleType": "tvSeries",
+    "avgRating": 6.1,
+    "avgVotes": 296
+  },
+  {
+    "totalTitles": 404,
+    "genre": "Sci-Fi",
+    "titleType": "tvSeries",
+    "avgRating": 6.77,
+    "avgVotes": 3591
+  },
+  {
+    "totalTitles": 17,
+    "genre": "Reality-TV",
+    "titleType": "movie",
+    "avgRating": 7.18,
+    "avgVotes": 30
+  },
+  {
+    "totalTitles": 2435,
+    "genre": "Animation",
+    "titleType": "tvSeries",
+    "avgRating": 6.89,
+    "avgVotes": 2206
+  },
+  {
+    "totalTitles": 7679,
+    "genre": "Action",
+    "titleType": "movie",
+    "avgRating": 5.75,
+    "avgVotes": 10899
+  },
+  {
+    "totalTitles": 239,
+    "genre": "Short",
+    "titleType": "tvSeries",
+    "avgRating": 6.85,
+    "avgVotes": 352
+  },
+  {
+    "totalTitles": 1815,
+    "genre": "Sci-Fi",
+    "titleType": "movie",
+    "avgRating": 5.28,
+    "avgVotes": 17361
+  },
+  {
+    "totalTitles": 11,
+    "genre": "Talk-Show",
+    "titleType": "movie",
+    "avgRating": 7.21,
+    "avgVotes": 54
+  },
+  {
+    "totalTitles": 34032,
+    "genre": "Drama",
+    "titleType": "movie",
+    "avgRating": 6.2,
+    "avgVotes": 4129
+  },
+  {
+    "totalTitles": 1844,
+    "genre": "Romance",
+    "titleType": "tvSeries",
+    "avgRating": 6.82,
+    "avgVotes": 1757
+  },
+  {
+    "totalTitles": 1411,
+    "genre": "Animation",
+    "titleType": "movie",
+    "avgRating": 6.34,
+    "avgVotes": 10582
+  },
+  {
+    "totalTitles": 6359,
+    "genre": "Thriller",
+    "titleType": "movie",
+    "avgRating": 5.58,
+    "avgVotes": 7448
+  },
+  {
+    "totalTitles": 7064,
+    "genre": "Comedy",
+    "titleType": "tvSeries",
+    "avgRating": 6.8,
+    "avgVotes": 1841
+  },
+  {
+    "totalTitles": 4581,
+    "genre": "Adventure",
+    "titleType": "movie",
+    "avgRating": 5.84,
+    "avgVotes": 16520
+  },
+  {
+    "totalTitles": 1872,
+    "genre": "Family",
+    "titleType": "tvSeries",
+    "avgRating": 6.88,
+    "avgVotes": 598
+  },
+  {
+    "totalTitles": 2058,
+    "genre": "Music",
+    "titleType": "movie",
+    "avgRating": 6.79,
+    "avgVotes": 3045
+  },
+  {
+    "totalTitles": 521,
+    "genre": "Sport",
+    "titleType": "tvSeries",
+    "avgRating": 7.01,
+    "avgVotes": 735
+  },
+  {
+    "totalTitles": 12384,
+    "genre": "Documentary",
+    "titleType": "movie",
+    "avgRating": 7.16,
+    "avgVotes": 333
+  },
+  {
+    "totalTitles": 1630,
+    "genre": "Adventure",
+    "titleType": "tvSeries",
+    "avgRating": 7.02,
+    "avgVotes": 5539
+  },
+  {
+    "totalTitles": 1497,
+    "genre": "Musical",
+    "titleType": "movie",
+    "avgRating": 6.12,
+    "avgVotes": 1565
+  },
+  {
+    "totalTitles": 1752,
+    "genre": "Crime",
+    "titleType": "tvSeries",
+    "avgRating": 6.92,
+    "avgVotes": 4868
+  },
+  {
+    "totalTitles": 810,
+    "genre": "Mystery",
+    "titleType": "tvSeries",
+    "avgRating": 6.9,
+    "avgVotes": 5344
+  },
+  {
+    "totalTitles": 156,
+    "genre": "War",
+    "titleType": "tvSeries",
+    "avgRating": 7.12,
+    "avgVotes": 900
+  },
+  {
+    "totalTitles": 2760,
+    "genre": "Documentary",
+    "titleType": "tvSeries",
+    "avgRating": 7.31,
+    "avgVotes": 308
+  },
+  {
+    "totalTitles": 6507,
+    "genre": "Crime",
+    "titleType": "movie",
+    "avgRating": 5.98,
+    "avgVotes": 7950
+  },
+  {
+    "totalTitles": 2559,
+    "genre": "Reality-TV",
+    "titleType": "tvSeries",
+    "avgRating": 6.47,
+    "avgVotes": 333
+  },
+  {
+    "totalTitles": 17841,
+    "genre": "Comedy",
+    "titleType": "movie",
+    "avgRating": 5.88,
+    "avgVotes": 4608
+  },
+  {
+    "totalTitles": 962,
+    "genre": "Sport",
+    "titleType": "movie",
+    "avgRating": 6.66,
+    "avgVotes": 5165
+  },
+  {
+    "totalTitles": 501,
+    "genre": "Horror",
+    "titleType": "tvSeries",
+    "avgRating": 6.8,
+    "avgVotes": 3075
+  },
+  {
+    "totalTitles": 676,
+    "genre": "History",
+    "titleType": "tvSeries",
+    "avgRating": 7.25,
+    "avgVotes": 997
+  },
+  {
+    "totalTitles": 150,
+    "genre": "News",
+    "titleType": "movie",
+    "avgRating": 7.27,
+    "avgVotes": 261
+  },
+  {
+    "totalTitles": 5802,
+    "genre": "Horror",
+    "titleType": "movie",
+    "avgRating": 4.97,
+    "avgVotes": 4632
+  },
+  {
+    "totalTitles": 2963,
+    "genre": "Mystery",
+    "titleType": "movie",
+    "avgRating": 5.83,
+    "avgVotes": 10003
+  }
+]
