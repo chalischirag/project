@@ -1,0 +1,135 @@
+[
+  {
+    "$match": {
+      "startYear": {
+        "$gte": 2010,
+        "$lte": 2025
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "year": "$startYear",
+        "titleType": "$titleType"
+      },
+      "totalTitles": {
+        "$sum": 1
+      },
+      "avgRating": {
+        "$avg": "$averageRating"
+      },
+      "avgVotes": {
+        "$avg": "$numVotes"
+      },
+      "totalVotes": {
+        "$sum": "$numVotes"
+      },
+      "hiddenGems": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$gte": [
+                    "$averageRating",
+                    8
+                  ]
+                },
+                {
+                  "$gte": [
+                    "$numVotes",
+                    20
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$numVotes",
+                    55
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "highRated": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gte": [
+                "$averageRating",
+                8
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "weightedSum": {
+        "$sum": {
+          "$multiply": [
+            "$averageRating",
+            "$numVotes"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "year": "$_id.year",
+      "titleType": "$_id.titleType",
+      "totalTitles": 1,
+      "totalVotes": 1,
+      "hiddenGems": 1,
+      "highRated": 1,
+      "avgRating": {
+        "$round": [
+          "$avgRating",
+          2
+        ]
+      },
+      "avgVotes": {
+        "$round": [
+          "$avgVotes",
+          0
+        ]
+      },
+      "weightedRating": {
+        "$round": [
+          {
+            "$divide": [
+              "$weightedSum",
+              "$totalVotes"
+            ]
+          },
+          2
+        ]
+      },
+      "highRatedPercentage": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$highRated",
+                  "$totalTitles"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_market_trends"
+  }
+]
