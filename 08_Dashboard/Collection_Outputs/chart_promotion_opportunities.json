@@ -1,0 +1,198 @@
+[
+  {
+    "totalTitles": 4727,
+    "hiddenGems": 176,
+    "qualityConcerns": 137,
+    "genre": "Family",
+    "hiddenGemPercentage": 3.72
+  },
+  {
+    "totalTitles": 2722,
+    "hiddenGems": 146,
+    "qualityConcerns": 58,
+    "genre": "Music",
+    "hiddenGemPercentage": 5.36
+  },
+  {
+    "totalTitles": 1688,
+    "hiddenGems": 41,
+    "qualityConcerns": 29,
+    "genre": "War",
+    "hiddenGemPercentage": 2.43
+  },
+  {
+    "totalTitles": 2853,
+    "hiddenGems": 121,
+    "qualityConcerns": 29,
+    "genre": "History",
+    "hiddenGemPercentage": 4.24
+  },
+  {
+    "totalTitles": 6303,
+    "hiddenGems": 66,
+    "qualityConcerns": 742,
+    "genre": "Horror",
+    "hiddenGemPercentage": 1.05
+  },
+  {
+    "totalTitles": 3773,
+    "hiddenGems": 57,
+    "qualityConcerns": 330,
+    "genre": "Mystery",
+    "hiddenGemPercentage": 1.51
+  },
+  {
+    "totalTitles": 1642,
+    "hiddenGems": 34,
+    "qualityConcerns": 30,
+    "genre": "Musical",
+    "hiddenGemPercentage": 2.07
+  },
+  {
+    "totalTitles": 2576,
+    "hiddenGems": 119,
+    "qualityConcerns": 28,
+    "genre": "Reality-TV",
+    "hiddenGemPercentage": 4.62
+  },
+  {
+    "totalTitles": 967,
+    "hiddenGems": 25,
+    "qualityConcerns": 9,
+    "genre": "Game-Show",
+    "hiddenGemPercentage": 2.59
+  },
+  {
+    "totalTitles": 1199,
+    "hiddenGems": 9,
+    "qualityConcerns": 1,
+    "genre": "Adult",
+    "hiddenGemPercentage": 0.75
+  },
+  {
+    "totalTitles": 3093,
+    "hiddenGems": 48,
+    "qualityConcerns": 183,
+    "genre": "Fantasy",
+    "hiddenGemPercentage": 1.55
+  },
+  {
+    "totalTitles": 1185,
+    "hiddenGems": 2,
+    "qualityConcerns": 21,
+    "genre": "Western",
+    "hiddenGemPercentage": 0.17
+  },
+  {
+    "totalTitles": 1483,
+    "hiddenGems": 73,
+    "qualityConcerns": 30,
+    "genre": "Sport",
+    "hiddenGemPercentage": 4.92
+  },
+  {
+    "totalTitles": 8259,
+    "hiddenGems": 137,
+    "qualityConcerns": 399,
+    "genre": "Crime",
+    "hiddenGemPercentage": 1.66
+  },
+  {
+    "totalTitles": 174,
+    "hiddenGems": 0,
+    "qualityConcerns": 1,
+    "genre": "Film-Noir",
+    "hiddenGemPercentage": 0
+  },
+  {
+    "totalTitles": 15144,
+    "hiddenGems": 1062,
+    "qualityConcerns": 35,
+    "genre": "Documentary",
+    "hiddenGemPercentage": 7.01
+  },
+  {
+    "totalTitles": 9319,
+    "hiddenGems": 148,
+    "qualityConcerns": 699,
+    "genre": "Action",
+    "hiddenGemPercentage": 1.59
+  },
+  {
+    "totalTitles": 6211,
+    "hiddenGems": 129,
+    "qualityConcerns": 365,
+    "genre": "Adventure",
+    "hiddenGemPercentage": 2.08
+  },
+  {
+    "totalTitles": 239,
+    "hiddenGems": 18,
+    "qualityConcerns": 1,
+    "genre": "Short",
+    "hiddenGemPercentage": 7.53
+  },
+  {
+    "totalTitles": 610,
+    "hiddenGems": 33,
+    "qualityConcerns": 4,
+    "genre": "News",
+    "hiddenGemPercentage": 5.41
+  },
+  {
+    "totalTitles": 3846,
+    "hiddenGems": 126,
+    "qualityConcerns": 81,
+    "genre": "Animation",
+    "hiddenGemPercentage": 3.28
+  },
+  {
+    "totalTitles": 1250,
+    "hiddenGems": 80,
+    "qualityConcerns": 5,
+    "genre": "Talk-Show",
+    "hiddenGemPercentage": 6.4
+  },
+  {
+    "totalTitles": 6987,
+    "hiddenGems": 115,
+    "qualityConcerns": 598,
+    "genre": "Thriller",
+    "hiddenGemPercentage": 1.65
+  },
+  {
+    "totalTitles": 24905,
+    "hiddenGems": 567,
+    "qualityConcerns": 1000,
+    "genre": "Comedy",
+    "hiddenGemPercentage": 2.28
+  },
+  {
+    "totalTitles": 40749,
+    "hiddenGems": 865,
+    "qualityConcerns": 1118,
+    "genre": "Drama",
+    "hiddenGemPercentage": 2.12
+  },
+  {
+    "totalTitles": 2680,
+    "hiddenGems": 131,
+    "qualityConcerns": 39,
+    "genre": "Biography",
+    "hiddenGemPercentage": 4.89
+  },
+  {
+    "totalTitles": 2219,
+    "hiddenGems": 29,
+    "qualityConcerns": 258,
+    "genre": "Sci-Fi",
+    "hiddenGemPercentage": 1.31
+  },
+  {
+    "totalTitles": 10037,
+    "hiddenGems": 171,
+    "qualityConcerns": 390,
+    "genre": "Romance",
+    "hiddenGemPercentage": 1.7
+  }
+]
