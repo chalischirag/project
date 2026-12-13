@@ -1,0 +1,13 @@
+[
+  {
+    "_id": null,
+    "invalidID": 0,
+    "invalidRating": 0,
+    "invalidVotes": 0,
+    "invalidAdult": 0,
+    "invalidRuntime": 0,
+    "invalidStart": 0,
+    "invalidEnd": 0,
+    "endBeforeStart": 0
+  }
+]
