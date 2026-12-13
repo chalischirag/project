@@ -1,0 +1,43 @@
+[
+  {
+    "$project": {
+      "fields": {
+        "$objectToArray": "$$ROOT"
+      }
+    }
+  },
+  {
+    "$unwind": "$fields"
+  },
+  {
+    "$group": {
+      "_id": "$fields.k",
+      "present": {
+        "$sum": 1
+      },
+      "missing": {
+        "$sum": {
+          "$cond": [
+            {
+              "$in": [
+                "$fields.v",
+                [
+                  null,
+                  "",
+                  "\\N"
+                ]
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$sort": {
+      "missing": -1
+    }
+  }
+]
