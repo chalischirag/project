@@ -1,0 +1,88 @@
+[
+  {
+    "$match": {
+      "startYear": {
+        "$gte": 2021,
+        "$lte": 2025
+      },
+      "runtimeMinutes": {
+        "$gt": 0,
+        "$lte": 300
+      },
+      "genres": {
+        "$type": "array"
+      }
+    }
+  },
+  {
+    "$unwind": "$genres"
+  },
+  {
+    "$group": {
+      "_id": {
+        "genre": "$genres",
+        "titleType": "$titleType",
+        "runtimeCategory": "$runtimeCategory"
+      },
+      "totalTitles": {
+        "$sum": 1
+      },
+      "avgRating": {
+        "$avg": "$averageRating"
+      },
+      "avgVotes": {
+        "$avg": "$numVotes"
+      },
+      "medianVotes": {
+        "$median": {
+          "input": "$numVotes",
+          "method": "approximate"
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "totalTitles": {
+        "$gte": 100
+      },
+      "avgRating": {
+        "$gte": 6.5
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id.genre",
+      "titleType": "$_id.titleType",
+      "runtimeCategory": "$_id.runtimeCategory",
+      "totalTitles": 1,
+      "avgRating": {
+        "$round": [
+          "$avgRating",
+          2
+        ]
+      },
+      "avgVotes": {
+        "$round": [
+          "$avgVotes",
+          0
+        ]
+      },
+      "medianVotes": 1,
+      "combination": {
+        "$concat": [
+          "$_id.genre",
+          " | ",
+          "$_id.titleType",
+          " | ",
+          "$_id.runtimeCategory"
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_integrated_strategy"
+  }
+]
