@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "tvSeries",
+    "total": 24743,
+    "complete": 12729,
+    "coveragePercentage": 51.44
+  },
+  {
+    "_id": "movie",
+    "total": 75257,
+    "complete": 67366,
+    "coveragePercentage": 89.51
+  }
+]
