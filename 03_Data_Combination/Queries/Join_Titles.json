@@ -1,0 +1,30 @@
+[
+  {
+    "$lookup": {
+      "from": "title_ratings",
+      "localField": "tconst",
+      "foreignField": "tconst",
+      "as": "ratings"
+    }
+  },
+  {
+    "$unwind": "$ratings"
+  },
+  {
+    "$addFields": {
+      "averageRating": "$ratings.averageRating",
+      "numVotes": "$ratings.numVotes"
+    }
+  },
+  {
+    "$project": {
+      "ratings": 0
+    }
+  },
+  {
+    "$out": {
+      "db": "IMDb_BDMA",
+      "coll": "imdb_combined"
+    }
+  }
+]
