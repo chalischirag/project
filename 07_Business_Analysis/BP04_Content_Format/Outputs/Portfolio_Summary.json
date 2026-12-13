@@ -1,0 +1,24 @@
+[
+  {
+    "totalTitles": 75257,
+    "totalVotes": 273157808,
+    "hiddenGems": 1858,
+    "highRated": 6457,
+    "titleType": "movie",
+    "avgRating": 6.14,
+    "avgVotes": 3630,
+    "weightedRating": 6.98,
+    "highRatedPercentage": 8.58
+  },
+  {
+    "totalTitles": 24743,
+    "totalVotes": 38957910,
+    "hiddenGems": 1246,
+    "highRated": 4994,
+    "titleType": "tvSeries",
+    "avgRating": 6.77,
+    "avgVotes": 1575,
+    "weightedRating": 7.87,
+    "highRatedPercentage": 20.18
+  }
+]
