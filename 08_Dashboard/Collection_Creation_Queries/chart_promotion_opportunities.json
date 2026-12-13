@@ -1,0 +1,102 @@
+[
+  {
+    "$match": {
+      "genres": {
+        "$type": "array"
+      }
+    }
+  },
+  {
+    "$unwind": "$genres"
+  },
+  {
+    "$group": {
+      "_id": "$genres",
+      "totalTitles": {
+        "$sum": 1
+      },
+      "hiddenGems": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$gte": [
+                    "$averageRating",
+                    8
+                  ]
+                },
+                {
+                  "$gte": [
+                    "$numVotes",
+                    20
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$numVotes",
+                    55
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "qualityConcerns": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$lt": [
+                    "$averageRating",
+                    6
+                  ]
+                },
+                {
+                  "$gte": [
+                    "$numVotes",
+                    1581
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id",
+      "totalTitles": 1,
+      "hiddenGems": 1,
+      "qualityConcerns": 1,
+      "hiddenGemPercentage": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  "$hiddenGems",
+                  "$totalTitles"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_promotion_opportunities"
+  }
+]
