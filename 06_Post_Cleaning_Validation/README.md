@@ -1,0 +1,3 @@
+# Post-cleaning results
+
+100,000 retained; duplicate identifiers none. Ratings double 100,000; runtime int 81,867/null 18,133; genres array 96,590/null 3,410; start year int 99,986/null 14. Source reconciliation matched 100,000 with zero differences across 11 checked fields. Invalid ratings, votes, adult flags, runtimes and years zero under tested rules. Extended runtimes 163; future end year 2027: 17. Recorded findings, not raw exports.
