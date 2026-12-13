@@ -1,0 +1,108 @@
+[
+  {
+    "$match": {
+      "startYear": {
+        "$gte": 2016,
+        "$lte": 2025
+      },
+      "genres": {
+        "$type": "array"
+      }
+    }
+  },
+  {
+    "$unwind": "$genres"
+  },
+  {
+    "$group": {
+      "_id": "$genres",
+      "oldTitles": {
+        "$sum": {
+          "$cond": [
+            {
+              "$lte": [
+                "$startYear",
+                2020
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "newTitles": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gte": [
+                "$startYear",
+                2021
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "newRating": {
+        "$avg": {
+          "$cond": [
+            {
+              "$gte": [
+                "$startYear",
+                2021
+              ]
+            },
+            "$averageRating",
+            null
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "oldTitles": {
+        "$gt": 0
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id",
+      "oldTitles": 1,
+      "newTitles": 1,
+      "newRating": {
+        "$round": [
+          "$newRating",
+          2
+        ]
+      },
+      "growthPercentage": {
+        "$round": [
+          {
+            "$multiply": [
+              100,
+              {
+                "$divide": [
+                  {
+                    "$subtract": [
+                      "$newTitles",
+                      "$oldTitles"
+                    ]
+                  },
+                  "$oldTitles"
+                ]
+              }
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$out": "chart_genre_growth"
+  }
+]
