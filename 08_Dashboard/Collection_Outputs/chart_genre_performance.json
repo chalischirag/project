@@ -1,0 +1,254 @@
+[
+  {
+    "totalTitles": 3093,
+    "totalVotes": 32552322,
+    "genre": "Fantasy",
+    "avgRating": 6.08,
+    "avgVotes": 10525,
+    "weightedRating": 7.24,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 15144,
+    "totalVotes": 4968239,
+    "genre": "Documentary",
+    "avgRating": 7.19,
+    "avgVotes": 328,
+    "weightedRating": 7.21,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 8259,
+    "totalVotes": 60257128,
+    "genre": "Crime",
+    "avgRating": 6.18,
+    "avgVotes": 7296,
+    "weightedRating": 7.28,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 4727,
+    "totalVotes": 11776273,
+    "genre": "Family",
+    "avgRating": 6.45,
+    "avgVotes": 2491,
+    "weightedRating": 6.61,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 1483,
+    "totalVotes": 5351783,
+    "genre": "Sport",
+    "avgRating": 6.78,
+    "avgVotes": 3609,
+    "weightedRating": 7.09,
+    "strategicOpportunity": true
+  },
+  {
+    "totalTitles": 1185,
+    "totalVotes": 2220881,
+    "genre": "Western",
+    "avgRating": 5.86,
+    "avgVotes": 1874,
+    "weightedRating": 7.23,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 967,
+    "totalVotes": 286069,
+    "genre": "Game-Show",
+    "avgRating": 6.1,
+    "avgVotes": 296,
+    "weightedRating": 6.6,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 610,
+    "totalVotes": 100840,
+    "genre": "News",
+    "avgRating": 6.34,
+    "avgVotes": 165,
+    "weightedRating": 6.46,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 3846,
+    "totalVotes": 20303298,
+    "genre": "Animation",
+    "avgRating": 6.69,
+    "avgVotes": 5279,
+    "weightedRating": 7.5,
+    "strategicOpportunity": true
+  },
+  {
+    "totalTitles": 6987,
+    "totalVotes": 51038803,
+    "genre": "Thriller",
+    "avgRating": 5.69,
+    "avgVotes": 7305,
+    "weightedRating": 6.96,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 9319,
+    "totalVotes": 93032329,
+    "genre": "Action",
+    "avgRating": 5.95,
+    "avgVotes": 9983,
+    "weightedRating": 6.84,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 1642,
+    "totalVotes": 2408548,
+    "genre": "Musical",
+    "avgRating": 6.16,
+    "avgVotes": 1467,
+    "weightedRating": 6.88,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 6303,
+    "totalVotes": 28413763,
+    "genre": "Horror",
+    "avgRating": 5.11,
+    "avgVotes": 4508,
+    "weightedRating": 6.31,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 1688,
+    "totalVotes": 6734136,
+    "genre": "War",
+    "avgRating": 6.45,
+    "avgVotes": 3989,
+    "weightedRating": 7.81,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 2219,
+    "totalVotes": 32961425,
+    "genre": "Sci-Fi",
+    "avgRating": 5.55,
+    "avgVotes": 14854,
+    "weightedRating": 6.89,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 24905,
+    "totalVotes": 95222276,
+    "genre": "Comedy",
+    "avgRating": 6.14,
+    "avgVotes": 3823,
+    "weightedRating": 6.88,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 3773,
+    "totalVotes": 33968344,
+    "genre": "Mystery",
+    "avgRating": 6.06,
+    "avgVotes": 9003,
+    "weightedRating": 7.01,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 2853,
+    "totalVotes": 8605630,
+    "genre": "History",
+    "avgRating": 6.9,
+    "avgVotes": 3016,
+    "weightedRating": 7.24,
+    "strategicOpportunity": true
+  },
+  {
+    "totalTitles": 1199,
+    "totalVotes": 68739,
+    "genre": "Adult",
+    "avgRating": 5.82,
+    "avgVotes": 57,
+    "weightedRating": 5.77,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 239,
+    "totalVotes": 84220,
+    "genre": "Short",
+    "avgRating": 6.85,
+    "avgVotes": 352,
+    "weightedRating": 7.7,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 6211,
+    "totalVotes": 84706485,
+    "genre": "Adventure",
+    "avgRating": 6.15,
+    "avgVotes": 13638,
+    "weightedRating": 7.15,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 2576,
+    "totalVotes": 852555,
+    "genre": "Reality-TV",
+    "avgRating": 6.47,
+    "avgVotes": 331,
+    "weightedRating": 6.65,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 174,
+    "totalVotes": 1216295,
+    "genre": "Film-Noir",
+    "avgRating": 6.47,
+    "avgVotes": 6990,
+    "weightedRating": 7.66,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 2680,
+    "totalVotes": 17675944,
+    "genre": "Biography",
+    "avgRating": 6.92,
+    "avgVotes": 6596,
+    "weightedRating": 7.38,
+    "strategicOpportunity": true
+  },
+  {
+    "totalTitles": 10037,
+    "totalVotes": 33947306,
+    "genre": "Romance",
+    "avgRating": 6.21,
+    "avgVotes": 3382,
+    "weightedRating": 6.81,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 1250,
+    "totalVotes": 234891,
+    "genre": "Talk-Show",
+    "avgRating": 6.26,
+    "avgVotes": 188,
+    "weightedRating": 6.64,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 40749,
+    "totalVotes": 165463641,
+    "genre": "Drama",
+    "avgRating": 6.31,
+    "avgVotes": 4061,
+    "weightedRating": 7.37,
+    "strategicOpportunity": false
+  },
+  {
+    "totalTitles": 2722,
+    "totalVotes": 6479119,
+    "genre": "Music",
+    "avgRating": 6.72,
+    "avgVotes": 2380,
+    "weightedRating": 7.16,
+    "strategicOpportunity": false
+  }
+]
