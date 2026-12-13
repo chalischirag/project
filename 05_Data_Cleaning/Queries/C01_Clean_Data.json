@@ -1,0 +1,109 @@
+[
+  {
+    "$set": {
+      "startYear": {
+        "$toInt": "$startYear"
+      },
+      "endYear": {
+        "$toInt": "$endYear"
+      },
+      "runtimeMinutes": {
+        "$toInt": "$runtimeMinutes"
+      },
+      "isAdult": {
+        "$toInt": "$isAdult"
+      },
+      "averageRating": {
+        "$toDouble": "$averageRating"
+      },
+      "genres": {
+        "$cond": [
+          {
+            "$eq": [
+              "$genres",
+              null
+            ]
+          },
+          null,
+          {
+            "$split": [
+              "$genres",
+              ","
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$set": {
+      "runtimeCategory": {
+        "$switch": {
+          "branches": [
+            {
+              "case": {
+                "$eq": [
+                  "$runtimeMinutes",
+                  null
+                ]
+              },
+              "then": "Unknown"
+            },
+            {
+              "case": {
+                "$lt": [
+                  "$runtimeMinutes",
+                  40
+                ]
+              },
+              "then": "Under 40 minutes"
+            },
+            {
+              "case": {
+                "$lt": [
+                  "$runtimeMinutes",
+                  90
+                ]
+              },
+              "then": "40-89 minutes"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$runtimeMinutes",
+                  120
+                ]
+              },
+              "then": "90-120 minutes"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$runtimeMinutes",
+                  180
+                ]
+              },
+              "then": "121-180 minutes"
+            },
+            {
+              "case": {
+                "$lte": [
+                  "$runtimeMinutes",
+                  300
+                ]
+              },
+              "then": "181-300 minutes"
+            }
+          ],
+          "default": "Extended runtime"
+        }
+      }
+    }
+  },
+  {
+    "$out": {
+      "db": "IMDb_BDMA",
+      "coll": "imdb_cleaned"
+    }
+  }
+]
