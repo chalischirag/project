@@ -1,0 +1,35 @@
+[
+  {
+    "$group": {
+      "_id": "$tconst",
+      "n": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "records": {
+        "$sum": "$n"
+      },
+      "uniqueKeys": {
+        "$sum": 1
+      },
+      "duplicateKeys": {
+        "$sum": {
+          "$cond": [
+            {
+              "$gt": [
+                "$n",
+                1
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+]
