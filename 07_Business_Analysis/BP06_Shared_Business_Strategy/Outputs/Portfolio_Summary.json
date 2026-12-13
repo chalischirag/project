@@ -1,0 +1,212 @@
+[
+  {
+    "totalTitles": 782,
+    "medianVotes": 507,
+    "genre": "Drama",
+    "titleType": "movie",
+    "runtimeCategory": "121-180 minutes",
+    "avgRating": 6.61,
+    "avgVotes": 10739,
+    "combination": "Drama | movie | 121-180 minutes"
+  },
+  {
+    "totalTitles": 189,
+    "medianVotes": 444,
+    "genre": "Romance",
+    "titleType": "movie",
+    "runtimeCategory": "121-180 minutes",
+    "avgRating": 6.56,
+    "avgVotes": 4939,
+    "combination": "Romance | movie | 121-180 minutes"
+  },
+  {
+    "totalTitles": 526,
+    "medianVotes": 343,
+    "genre": "Drama",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 6.91,
+    "avgVotes": 7322,
+    "combination": "Drama | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 187,
+    "medianVotes": 340,
+    "genre": "Crime",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 6.87,
+    "avgVotes": 5594,
+    "combination": "Crime | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 132,
+    "medianVotes": 317,
+    "genre": "Romance",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 7.05,
+    "avgVotes": 2157,
+    "combination": "Romance | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 121,
+    "medianVotes": 304,
+    "genre": "Mystery",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 6.87,
+    "avgVotes": 8150,
+    "combination": "Mystery | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 189,
+    "medianVotes": 281,
+    "genre": "Biography",
+    "titleType": "movie",
+    "runtimeCategory": "90-120 minutes",
+    "avgRating": 6.66,
+    "avgVotes": 2372,
+    "combination": "Biography | movie | 90-120 minutes"
+  },
+  {
+    "totalTitles": 134,
+    "medianVotes": 276,
+    "genre": "History",
+    "titleType": "movie",
+    "runtimeCategory": "90-120 minutes",
+    "avgRating": 6.61,
+    "avgVotes": 3531,
+    "combination": "History | movie | 90-120 minutes"
+  },
+  {
+    "totalTitles": 137,
+    "medianVotes": 268,
+    "genre": "Adventure",
+    "titleType": "tvSeries",
+    "runtimeCategory": "Under 40 minutes",
+    "avgRating": 6.89,
+    "avgVotes": 3478,
+    "combination": "Adventure | tvSeries | Under 40 minutes"
+  },
+  {
+    "totalTitles": 111,
+    "medianVotes": 268,
+    "genre": "Action",
+    "titleType": "tvSeries",
+    "runtimeCategory": "Under 40 minutes",
+    "avgRating": 6.96,
+    "avgVotes": 4515,
+    "combination": "Action | tvSeries | Under 40 minutes"
+  },
+  {
+    "totalTitles": 175,
+    "medianVotes": 190,
+    "genre": "Comedy",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 6.89,
+    "avgVotes": 2547,
+    "combination": "Comedy | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 162,
+    "medianVotes": 155,
+    "genre": "Music",
+    "titleType": "movie",
+    "runtimeCategory": "90-120 minutes",
+    "avgRating": 6.89,
+    "avgVotes": 1099,
+    "combination": "Music | movie | 90-120 minutes"
+  },
+  {
+    "totalTitles": 240,
+    "medianVotes": 151,
+    "genre": "Animation",
+    "titleType": "tvSeries",
+    "runtimeCategory": "Under 40 minutes",
+    "avgRating": 6.9,
+    "avgVotes": 2795,
+    "combination": "Animation | tvSeries | Under 40 minutes"
+  },
+  {
+    "totalTitles": 348,
+    "medianVotes": 150,
+    "genre": "Comedy",
+    "titleType": "tvSeries",
+    "runtimeCategory": "Under 40 minutes",
+    "avgRating": 6.81,
+    "avgVotes": 3450,
+    "combination": "Comedy | tvSeries | Under 40 minutes"
+  },
+  {
+    "totalTitles": 101,
+    "medianVotes": 140,
+    "genre": "Sport",
+    "titleType": "movie",
+    "runtimeCategory": "90-120 minutes",
+    "avgRating": 6.84,
+    "avgVotes": 3965,
+    "combination": "Sport | movie | 90-120 minutes"
+  },
+  {
+    "totalTitles": 224,
+    "medianVotes": 91,
+    "genre": "Drama",
+    "titleType": "tvSeries",
+    "runtimeCategory": "Under 40 minutes",
+    "avgRating": 7,
+    "avgVotes": 3870,
+    "combination": "Drama | tvSeries | Under 40 minutes"
+  },
+  {
+    "totalTitles": 176,
+    "medianVotes": 63,
+    "genre": "Documentary",
+    "titleType": "tvSeries",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 7.22,
+    "avgVotes": 1142,
+    "combination": "Documentary | tvSeries | 40-89 minutes"
+  },
+  {
+    "totalTitles": 895,
+    "medianVotes": 50,
+    "genre": "Documentary",
+    "titleType": "movie",
+    "runtimeCategory": "90-120 minutes",
+    "avgRating": 7.23,
+    "avgVotes": 644,
+    "combination": "Documentary | movie | 90-120 minutes"
+  },
+  {
+    "totalTitles": 133,
+    "medianVotes": 37,
+    "genre": "Biography",
+    "titleType": "movie",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 6.74,
+    "avgVotes": 218,
+    "combination": "Biography | movie | 40-89 minutes"
+  },
+  {
+    "totalTitles": 119,
+    "medianVotes": 32,
+    "genre": "Music",
+    "titleType": "movie",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 7.01,
+    "avgVotes": 182,
+    "combination": "Music | movie | 40-89 minutes"
+  },
+  {
+    "totalTitles": 1545,
+    "medianVotes": 22,
+    "genre": "Documentary",
+    "titleType": "movie",
+    "runtimeCategory": "40-89 minutes",
+    "avgRating": 7.11,
+    "avgVotes": 130,
+    "combination": "Documentary | movie | 40-89 minutes"
+  }
+]
