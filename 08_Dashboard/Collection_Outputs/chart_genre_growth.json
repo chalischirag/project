@@ -1,0 +1,191 @@
+[
+  {
+    "oldTitles": 730,
+    "newTitles": 737,
+    "genre": "Mystery",
+    "newRating": 6.09,
+    "growthPercentage": 0.96
+  },
+  {
+    "oldTitles": 1290,
+    "newTitles": 1402,
+    "genre": "Romance",
+    "newRating": 6.43,
+    "growthPercentage": 8.68
+  },
+  {
+    "oldTitles": 123,
+    "newTitles": 110,
+    "genre": "Musical",
+    "newRating": 6.21,
+    "growthPercentage": -10.57
+  },
+  {
+    "oldTitles": 5811,
+    "newTitles": 6330,
+    "genre": "Drama",
+    "newRating": 6.43,
+    "growthPercentage": 8.93
+  },
+  {
+    "oldTitles": 436,
+    "newTitles": 388,
+    "genre": "Music",
+    "newRating": 6.97,
+    "growthPercentage": -11.01
+  },
+  {
+    "oldTitles": 34,
+    "newTitles": 59,
+    "genre": "Western",
+    "newRating": 5.32,
+    "growthPercentage": 73.53
+  },
+  {
+    "oldTitles": 61,
+    "newTitles": 27,
+    "genre": "Short",
+    "newRating": 6.83,
+    "growthPercentage": -55.74
+  },
+  {
+    "oldTitles": 1310,
+    "newTitles": 1523,
+    "genre": "Action",
+    "newRating": 6.09,
+    "growthPercentage": 16.26
+  },
+  {
+    "oldTitles": 698,
+    "newTitles": 819,
+    "genre": "Animation",
+    "newRating": 6.66,
+    "growthPercentage": 17.34
+  },
+  {
+    "oldTitles": 3656,
+    "newTitles": 3524,
+    "genre": "Comedy",
+    "newRating": 6.23,
+    "growthPercentage": -3.61
+  },
+  {
+    "oldTitles": 288,
+    "newTitles": 298,
+    "genre": "Sport",
+    "newRating": 7.07,
+    "growthPercentage": 3.47
+  },
+  {
+    "oldTitles": 549,
+    "newTitles": 458,
+    "genre": "Biography",
+    "newRating": 6.8,
+    "growthPercentage": -16.58
+  },
+  {
+    "oldTitles": 575,
+    "newTitles": 516,
+    "genre": "Fantasy",
+    "newRating": 6.05,
+    "growthPercentage": -10.26
+  },
+  {
+    "oldTitles": 659,
+    "newTitles": 597,
+    "genre": "Family",
+    "newRating": 6.36,
+    "growthPercentage": -9.41
+  },
+  {
+    "oldTitles": 1289,
+    "newTitles": 1475,
+    "genre": "Horror",
+    "newRating": 5.01,
+    "growthPercentage": 14.43
+  },
+  {
+    "oldTitles": 157,
+    "newTitles": 134,
+    "genre": "War",
+    "newRating": 6.44,
+    "growthPercentage": -14.65
+  },
+  {
+    "oldTitles": 152,
+    "newTitles": 174,
+    "genre": "Game-Show",
+    "newRating": 6.41,
+    "growthPercentage": 14.47
+  },
+  {
+    "oldTitles": 850,
+    "newTitles": 862,
+    "genre": "Adventure",
+    "newRating": 6.28,
+    "growthPercentage": 1.41
+  },
+  {
+    "oldTitles": 72,
+    "newTitles": 53,
+    "genre": "News",
+    "newRating": 5.97,
+    "growthPercentage": -26.39
+  },
+  {
+    "oldTitles": 77,
+    "newTitles": 19,
+    "genre": "Adult",
+    "newRating": 7.07,
+    "growthPercentage": -75.32
+  },
+  {
+    "oldTitles": 3493,
+    "newTitles": 3337,
+    "genre": "Documentary",
+    "newRating": 7.19,
+    "growthPercentage": -4.47
+  },
+  {
+    "oldTitles": 545,
+    "newTitles": 564,
+    "genre": "Reality-TV",
+    "newRating": 6.51,
+    "growthPercentage": 3.49
+  },
+  {
+    "oldTitles": 371,
+    "newTitles": 436,
+    "genre": "Sci-Fi",
+    "newRating": 5.5,
+    "growthPercentage": 17.52
+  },
+  {
+    "oldTitles": 1144,
+    "newTitles": 1317,
+    "genre": "Crime",
+    "newRating": 6.34,
+    "growthPercentage": 15.12
+  },
+  {
+    "oldTitles": 295,
+    "newTitles": 167,
+    "genre": "Talk-Show",
+    "newRating": 6.04,
+    "growthPercentage": -43.39
+  },
+  {
+    "oldTitles": 485,
+    "newTitles": 464,
+    "genre": "History",
+    "newRating": 6.89,
+    "growthPercentage": -4.33
+  },
+  {
+    "oldTitles": 1263,
+    "newTitles": 1723,
+    "genre": "Thriller",
+    "newRating": 5.73,
+    "growthPercentage": 36.42
+  }
+]
