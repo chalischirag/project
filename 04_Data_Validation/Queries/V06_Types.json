@@ -1,0 +1,25 @@
+[
+  {
+    "$project": {
+      "fields": {
+        "$objectToArray": "$$ROOT"
+      }
+    }
+  },
+  {
+    "$unwind": "$fields"
+  },
+  {
+    "$group": {
+      "_id": {
+        "field": "$fields.k",
+        "type": {
+          "$type": "$fields.v"
+        }
+      },
+      "count": {
+        "$sum": 1
+      }
+    }
+  }
+]
